@@ -9,6 +9,7 @@ To download the up to date model code and documentation, click [here](https://gi
 * **VOM_0.1**: This code should be compiler-independent and is accompanied by a detailed documentation.
 * **VOM_0.2**: Updated version of the code and documentation.  
 * **last_rew_based**: Most up-to-date version of model that was still based on original REW-formulation of the water balance. 
+* **AoB2015**: Version of code used for Schymanski et al. (2015), Annals of Botany Plants.
 
 The model is described in the folder VOM-docu of the main branch or each tag, which contains an html documentation and instructions on how to compile and run the model, as well as a pdf documentation.
 
