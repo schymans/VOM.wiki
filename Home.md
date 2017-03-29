@@ -16,3 +16,6 @@ The model is described in the folder VOM-docu of the main branch or each tag, wh
 ## Literature
 Schymanski, S.J., Sivapalan, M., Roderick, M.L., Hutley, L.B. and Beringer, J. (2009): An Optimality-Based Model of the Dynamic Feedbacks between Natural Vegetaton and the Water Balance. Water Resources Research 45, p.W01412. doi: 10.1029/2008WR006841. [http://www.bgc-jena.mpg.de/bgc-theory/index.php/Pubs/2009-WRR-SS](http://www.bgc-jena.mpg.de/bgc-theory/index.php/Pubs/2009-WRR-SS)
 
+Schymanski, S. J., Roderick, M. L. and Sivapalan, M. (2015): Using an optimality model to understand medium and long-term responses of vegetation water use to elevated atmospheric CO2 concentrations, AoB PLANTS, 7, plv060, doi:10.1093/aobpla/plv060. [https://academic.oup.com/aobpla/article/doi/10.1093/aobpla/plv060/201663/Using-an-optimality-model-to-understand-medium-and](https://academic.oup.com/aobpla/article/doi/10.1093/aobpla/plv060/201663/Using-an-optimality-model-to-understand-medium-and)
+
+
